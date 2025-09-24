@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+</head>
+<body>
+    <h1>{{ titulo }}</h1>
+    <table border="1">
+        <tr>
+            <th>Fecha</th>
+            <th>Magnitud</th>
+            <th>Ubicación</th>
+        </tr>
+        {% for evento in datos %}
+        <tr>
+            <td>{{ evento.Fecha }}</td>
+            <td>{{ evento.Magnitud }}</td>
+            <td>{{ evento.Ubicación }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
